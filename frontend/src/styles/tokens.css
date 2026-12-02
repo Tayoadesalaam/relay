@@ -1,0 +1,41 @@
+/* Design tokens. Black and white only: every colour is a neutral grey. */
+
+:root {
+  --font-sans: "Geist Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Newsreader Variable", Georgia, "Times New Roman", serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 22px;
+  --radius-full: 999px;
+
+  --sidebar-width: 280px;
+  --content-width: 760px;
+}
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f0f0f;          /* main surface */
+  --sidebar: #000000;     /* darkest surface */
+  --surface: #1a1a1a;     /* inputs, composer, bubbles */
+  --hover: #222222;
+  --border: #2b2b2b;
+  --text: #f2f2f2;
+  --muted: #8c8c8c;
+  --inverse-bg: #f2f2f2;  /* primary buttons and your own avatar */
+  --inverse-text: #000000;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --sidebar: #f4f4f4;
+  --surface: #f4f4f4;
+  --hover: #ebebeb;
+  --border: #e2e2e2;
+  --text: #000000;
+  --muted: #6b6b6b;
+  --inverse-bg: #000000;
+  --inverse-text: #ffffff;
+}

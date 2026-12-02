@@ -1,0 +1,13 @@
+[Unit]
+Description=Relay chat server
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/opt/relay/backend
+EnvironmentFile=/opt/relay/backend/.env
+ExecStart=/opt/relay/backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

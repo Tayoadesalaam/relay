@@ -1,0 +1,6 @@
+# Replace chat.example.com with your domain (it must point at the server's public IP).
+# Caddy gets a certificate automatically and forwards HTTPS and WebSocket traffic to the app.
+# The raw TCP chat port (9000) is NOT proxied: clients connect to it directly.
+chat.example.com {
+    reverse_proxy 127.0.0.1:8000
+}

@@ -1,0 +1,16 @@
+# secrets and local data
+.env
+*.db
+logs/
+*.pcap
+*.pcapng
+
+# python
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+
+# node
+node_modules/
+frontend/dist/
